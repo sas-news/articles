@@ -9,7 +9,7 @@
   <!-- 1 -->
   <rect x="20" y="90" rx="12" ry="12" width="200" height="130" fill="#eef4ff" stroke="#2f6fed" stroke-width="2"/>
   <text x="120" y="140" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#172033">使いたいとき</text>
-  <text x="120" y="175" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#687386">cpg up</text>
+  <text x="120" y="175" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#687386">APIで作成</text>
 
   <!-- 2 -->
   <rect x="260" y="90" rx="12" ry="12" width="200" height="130" fill="#eef4ff" stroke="#2f6fed" stroke-width="2"/>
@@ -25,7 +25,7 @@
 
   <!-- 4 -->
   <rect x="740" y="90" rx="12" ry="12" width="200" height="130" fill="#fff7ea" stroke="#9a5b00" stroke-width="2"/>
-  <text x="840" y="133" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#172033">cpg down / TTL</text>
+  <text x="840" y="133" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#172033">APIで削除</text>
   <text x="840" y="166" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">VPS・ボリューム・SG</text>
   <text x="840" y="194" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">を削除（404確認）</text>
 

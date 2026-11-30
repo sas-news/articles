@@ -27,21 +27,21 @@
   <text x="420" y="167" font-family="Noto Sans CJK JP" font-size="20" fill="#172033">GET /v2/images</text>
   <text x="420" y="192" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">イメージIDを探す（512MBなら Debian 13 = debian-13.5）</text>
 
-  <!-- 3 block-storage -->
+  <!-- 3 networking (SG before volume, matching the article order) -->
   <circle cx="50" cy="280" r="19" fill="#2f6fed"/>
   <text x="50" y="288" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="20" font-weight="500" fill="#ffffff">3</text>
   <rect x="90" y="258" rx="9" ry="9" width="300" height="44" fill="#eef4ff" stroke="#2f6fed" stroke-width="1.5"/>
-  <text x="240" y="287" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#172033">block-storage.c3j1.conoha.io</text>
-  <text x="420" y="277" font-family="Noto Sans CJK JP" font-size="20" fill="#172033">POST /v3/&#123;tenant&#125;/volumes</text>
-  <text x="420" y="302" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">イメージからブートボリューム作成 → available になるまで待つ</text>
+  <text x="240" y="287" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#172033">networking.c3j1.conoha.io</text>
+  <text x="420" y="277" font-family="Noto Sans CJK JP" font-size="20" fill="#172033">POST /v2.0/security-groups 等</text>
+  <text x="420" y="302" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">SG を作って、開けたいポートのルールを追加</text>
 
-  <!-- 4 networking -->
+  <!-- 4 block-storage -->
   <circle cx="50" cy="390" r="19" fill="#2f6fed"/>
   <text x="50" y="398" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="20" font-weight="500" fill="#ffffff">4</text>
   <rect x="90" y="368" rx="9" ry="9" width="300" height="44" fill="#eef4ff" stroke="#2f6fed" stroke-width="1.5"/>
-  <text x="240" y="397" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#172033">networking.c3j1.conoha.io</text>
-  <text x="420" y="387" font-family="Noto Sans CJK JP" font-size="20" fill="#172033">POST /v2.0/security-groups 等</text>
-  <text x="420" y="412" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">SG を作って、開けたいポートのルールを追加</text>
+  <text x="240" y="397" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#172033">block-storage.c3j1.conoha.io</text>
+  <text x="420" y="387" font-family="Noto Sans CJK JP" font-size="20" fill="#172033">POST /v3/&#123;tenant&#125;/volumes</text>
+  <text x="420" y="412" font-family="Noto Sans CJK JP" font-size="18" fill="#687386">イメージからブートボリューム作成 → available になるまで待つ</text>
 
   <!-- 5 compute create -->
   <circle cx="50" cy="500" r="19" fill="#2f6fed"/>
