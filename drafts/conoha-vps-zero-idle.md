@@ -18,7 +18,7 @@ source: sas-news/conoha-port-gate（実装に基づく）。
 # ConoHa APIでVPSを生やしては消す話
 
 # はじめに
-自宅サーバーでMinecraftを動かしているんですが、24時間公開するほどでもない。かといって固定でVPSを借りると、使わない時間も課金され続けます。
+自宅サーバーでMinecraftを動かしているんですが、24時間公開するほどでもない。常時公開したいのはサイトくらいで、それはCloudflare Tunnelで自宅から直接出しているので、リバースプロキシ用のVPSを常時立てておく理由がありません。ゲームは内輪の人が遊びたいときだけ。かといって固定でVPSを借りると、使わない時間も課金され続けます。
 ConoHa VPSは時間課金です。ただし停止しても課金は止まらず、削除でしか止まりません（[公式FAQ](https://support.conoha.jp/common/faq/payment-q/billing-q/)）。なので「使うときだけAPIでVPSを作って、終わったら即消す」形にすれば、待機中はずっと0円になります。
 ConoHa VPS Ver.3.0にはOpenStackベースのAPIが付いているので、作成から削除まで全部APIでやります。この記事はそのときの記録です。APIの話が主体なので、自動化ツールの話は最後にちょっとだけ出てきます。
 
@@ -217,6 +217,8 @@ cost     : 約 1.3 円
 $ cpg down
 closing: 5f3c1a2b (mc)
 ```
+
+うちでは内輪のDiscord botからこれを叩いています。遊びたいときにDiscordでボタンを押すと生えて、TTLで勝手に消える。APIは`Idempotency-Key`付きで冪等なので、連打してもVPSが二重に生えることはありません。
 
 VPSの中ではcloud-initがratholeというトンネルを起動して、VPSの公開ポートを自宅のMinecraftサーバーへ転送しています。自宅からはoutbound接続だけで済むので、自宅ルーターのポート開放は不要です。DNSは、セッション中は`mc.example.com`がVPSのIPを指すように切り替えて、閉じたら接続できないIPに戻します。
 
